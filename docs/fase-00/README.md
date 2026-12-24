@@ -2,9 +2,9 @@
 
 > Projeto 3 do homelab: colocar a infraestrutura dos projetos 1 (AD, DNS, DHCP) e 2 (Zabbix, Grafana, GLPI) atrás de um firewall pfSense, em redes separadas, com detecção de ataques simulados (Wazuh e Suricata) e resposta registrada em chamado no GLPI.
 
-**Período:** 29/10/2026 a 16/12/2026
-**Passo a passo:** [passo-a-passo.md](passo-a-passo.md)
-**Capturas:** [capturas/](capturas/) (`f0-01` a `f0-86`)
+- **Período:** 29/10/2026 a 16/12/2026
+- **Passo a passo:** [passo-a-passo.md](passo-a-passo.md)
+- **Capturas:** [capturas/](capturas/) (`f0-01` a `f0-86`)
 
 ## Objetivo
 
