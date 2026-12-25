@@ -7,8 +7,8 @@ Projeto 3 do meu homelab: colocar a infraestrutura dos projetos anteriores — [
 | Fase | Conteúdo | Situação |
 | :-: | :--- | :--- |
 | 0 | [Preparação do ambiente](docs/fase-00/README.md) | Concluída |
-| 1 | pfSense e isolamento da rede de casa | Próxima |
-| 2 | Segmentação: servidores e atacante | — |
+| 1 | [pfSense e isolamento da rede de casa](docs/fase-01/README.md) | Concluída |
+| 2 | Segmentação: servidores e atacante | Próxima |
 | 3 | Migração do AD, DNS e DHCP | — |
 | 4 | Wazuh (SIEM) | — |
 | 5 | Suricata (IDS) | — |
